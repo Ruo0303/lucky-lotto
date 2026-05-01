@@ -1,0 +1,58 @@
+body {
+    text-align: center;
+    background-color: #eef2f5;
+    font-family: "Chiron GoRound TC", sans-serif;
+}
+h1{
+    color: #003187;
+}
+.chiron-goround-tc {
+    font-family: "Chiron GoRound TC", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+}
+.numbers{
+    margin: 20px 600px;
+    padding: 10px;
+    text-align: center;
+    font-weight: bolder;
+    border-radius: 20px;
+    background-color: #ffffff;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+button{
+    border-radius: 25px;
+    font-size: 20px;
+    font-weight:bolder;
+    padding: 8px;
+    color: #7995c8;
+    background-color: #ffffff;
+    transition: transform 0.1s ease-in-out;
+}
+button:hover{
+    transform: scale(1.02);
+}
+.ball{
+    display: inline-block;
+    width: 60px;
+    height: 60px;
+    text-align: center;
+    font-size: 25px;
+    line-height: 60px;
+    font-weight: bold;
+    margin: 10px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 30% 30%, #fff0e0, #ff8800);
+    box-shadow:
+            inset -5px -8px 10px rgba(115, 115, 115, 0.2),
+            inset 5px 5px 10px rgba(221, 221, 221, 0.5),
+            2px 4px 8px rgba(119, 119, 119, 0.3);
+}
+.special-wrap {
+    display: inline-block;
+}
+.ball.special{
+    color: #ffffff;
+    background: radial-gradient(circle at 30% 30%, #ffb3b3, #ff0000);
+}
